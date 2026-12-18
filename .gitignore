@@ -1,0 +1,49 @@
+# Node.js
+node_modules/
+dist/
+
+# Hardhat
+blockchain/cache/
+blockchain/artifacts/
+blockchain/coverage/
+blockchain/coverage.json
+blockchain/ignition/deployments/chain-31337/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Base de données
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Documents personnels
+backend/storage/
+
+# Variables d'environnement et secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Fichiers de sauvegarde
+*.bak
+
+# Logs
+*.log
+
+# Système
+.DS_Store
+Thumbs.db
+.agents/
+.claude/
+AGENTS.md
+CLAUDE.md
